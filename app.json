@@ -9,7 +9,7 @@
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon",
-      "bundleIdentifier": "com.iqraasad.HomeBakersApp",
+      "bundleIdentifier": "com.mahnoorwajid.homebakersapp",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
       }
@@ -22,7 +22,7 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.iqraasad.HomeBakersApp"
+      "package": "com.mahnoorwajid.homebakersapp"
     },
     "web": {
       "output": "server",
@@ -50,8 +50,9 @@
         }
       },
       "eas": {
-        "projectId": "c04d3962-066a-4e01-bc11-a1ec7b70b62d"
+        "projectId": "d7716ed9-bf3a-4329-8388-401b12b62fde"
       }
-    }
+    },
+    "owner": "mahnoorwajid"
   }
 }
